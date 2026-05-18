@@ -1,0 +1,4 @@
+agent-framework-github-copilot --pre
+python-dotenv
+azure-identity
+agent-framework
